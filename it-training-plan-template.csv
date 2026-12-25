@@ -1,0 +1,9 @@
+session_id,topic_sample,category,audience,format,duration_min,status
+TRN-001,Spotting phishing emails,Security,All staff,Demo,45,Scheduled
+TRN-002,Password manager basics,Security,All staff,Hands-on,60,Planned
+TRN-003,Spreadsheet tips for reports,Software,All staff,Hands-on,60,Scheduled
+TRN-004,New joiner IT induction,Process,New joiners,Demo,30,Done
+TRN-005,Printer and scanner basics,Hardware,All staff,Demo,30,Done
+TRN-006,Using AI tools safely at work,AI Tools,All staff,Demo,45,Planned
+TRN-007,Backup and file-sharing rules,Process,All staff,Self-study,20,Planned
+TRN-008,Helpdesk ticket writing,Process,IT team,Hands-on,45,Scheduled
